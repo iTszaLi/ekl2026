@@ -13,6 +13,8 @@ import {
 } from "./exhibition-authority-content";
 
 import { SITE_URL, OG_IMAGE, toAbsolute, normalizeRoutePath } from "./seo-paths";
+import { EXHIBITION_PROJECT_BY_SLUG, EXHIBITION_PROJECT_ROUTES } from "./exhibition-projects";
+import { exhibitionProjectSeo } from "./exhibition-project-seo";
 
 // Re-exported so existing imports (prerender.mjs, entry-server.tsx) keep working.
 export { SITE_URL, OG_IMAGE, toAbsolute, normalizeRoutePath };
@@ -273,6 +275,7 @@ export const ENGLISH_CONTENT_ROUTES: string[] = [
   "/",
   EXHIBITION_HUB_PATH,
   ...EXHIBITION_GUIDE_ROUTES,
+  ...EXHIBITION_PROJECT_ROUTES,
   "/services",
   "/about",
   "/gallery",
@@ -855,5 +858,8 @@ export function getSeoForPath(
   const mg = path.match(/^\/guides\/([^/]+)$/);
   const guide = mg ? EXHIBITION_GUIDE_BY_SLUG[mg[1]] : undefined;
   if (guide) return withHreflang(exhibitionGuideSeo(guide, language), path, language);
+  const mp = path.match(/^\/exhibition-projects\/([^/]+)$/);
+  const project = mp ? EXHIBITION_PROJECT_BY_SLUG[mp[1]] : undefined;
+  if (project) return withHreflang(exhibitionProjectSeo(project, language), path, language);
   return defaultSeo(localizedPath(path, language));
 }

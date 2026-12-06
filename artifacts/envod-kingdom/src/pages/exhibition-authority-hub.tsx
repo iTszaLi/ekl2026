@@ -7,6 +7,7 @@ import {
 import { useLanguage } from "@/lib/language-context";
 import { SERVICE_IMAGES } from "@/lib/service-images";
 import { EXHIBITION_GUIDES, EXHIBITION_HUB } from "@/lib/exhibition-authority-content";
+import { ExhibitionProjectPortfolio } from "@/components/ExhibitionProjectPortfolio";
 
 const exhibitionImage = SERVICE_IMAGES[11];
 const carnetImage = SERVICE_IMAGES[19];
@@ -285,6 +286,8 @@ export default function ExhibitionAuthorityHub() {
           </p>
         </div>
       </section>
+
+      <ExhibitionProjectPortfolio />
 
       <section id="exhibition-resources" className="border-y border-white/10 bg-[#0b1a2a]">
         <div className="mx-auto max-w-[1320px] px-5 py-16 sm:px-8 lg:px-14 lg:py-24">

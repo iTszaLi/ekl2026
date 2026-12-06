@@ -21,6 +21,7 @@ const Gallery = routePages.gallery.Page;
 const ServiceDetail = routePages.service.Page;
 const ExhibitionAuthorityHub = routePages.exhibitionHub.Page;
 const ExhibitionGuide = routePages.exhibitionGuide.Page;
+const ExhibitionProject = routePages.exhibitionProject.Page;
 const Industries = routePages.industries.Page;
 const IndustryDetail = routePages.industry.Page;
 const Vision2030 = routePages.vision.Page;
@@ -65,6 +66,9 @@ function Router() {
       </Route>
       <Route path="/guides/:slug">
         <MainLayout><ExhibitionGuide /></MainLayout>
+      </Route>
+      <Route path="/exhibition-projects/:slug">
+        <MainLayout><ExhibitionProject /></MainLayout>
       </Route>
       <Route path="/industries">
         <MainLayout><Industries /></MainLayout>

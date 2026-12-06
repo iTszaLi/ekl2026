@@ -26,6 +26,7 @@ export const routePages = {
   service: loadPage(() => import("../pages/service-detail")),
   exhibitionHub: loadPage(() => import("../pages/exhibition-authority-hub")),
   exhibitionGuide: loadPage(() => import("../pages/exhibition-guide")),
+  exhibitionProject: loadPage(() => import("../pages/exhibition-project")),
   industries: loadPage(() => import("../pages/industries")),
   industry: loadPage(() => import("../pages/industry-detail")),
   vision: loadPage(() => import("../pages/vision-2030")),
@@ -44,6 +45,7 @@ export async function preloadRoute(path: string): Promise<void> {
     : route.startsWith("/services/") ? routePages.service
     : route === "/exhibition-event-logistics-saudi-arabia" ? routePages.exhibitionHub
     : route.startsWith("/guides/") ? routePages.exhibitionGuide
+    : route.startsWith("/exhibition-projects/") ? routePages.exhibitionProject
     : route === "/industries" ? routePages.industries
     : route.startsWith("/industries/") ? routePages.industry
     : route === "/vision-2030" ? routePages.vision
