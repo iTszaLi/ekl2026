@@ -25,6 +25,8 @@ export default function ExhibitionAuthorityHub() {
       <section className="relative isolate min-h-[660px] overflow-hidden border-b border-white/10">
         <img
           src={exhibitionImage}
+          width={1536}
+          height={1024}
           alt={t("Freight being prepared for an exhibition shipment", "تجهيز شحنة مخصصة لمعرض")}
           className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
           fetchPriority="high"
@@ -165,7 +167,7 @@ export default function ExhibitionAuthorityHub() {
       <section className="mx-auto max-w-[1320px] px-5 py-16 sm:px-8 lg:px-14 lg:py-24">
         <div className={`grid items-center gap-10 lg:grid-cols-[1.1fr_.9fr] ${isRtl ? "lg:[direction:rtl]" : ""}`}>
           <div className="relative min-h-[340px] overflow-hidden sm:min-h-[450px]">
-            <img src={carnetImage} alt={t("Documents associated with temporary exhibition cargo", "مستندات مرتبطة بشحنات المعارض المؤقتة")} className="absolute inset-0 h-full w-full object-cover" loading="lazy" decoding="async" />
+            <img src={carnetImage} width={1536} height={1024} alt={t("Documents associated with temporary exhibition cargo", "مستندات مرتبطة بشحنات المعارض المؤقتة")} className="absolute inset-0 h-full w-full object-cover" loading="lazy" decoding="async" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#071321]/85 via-transparent to-transparent" />
             <span className={`absolute bottom-5 text-[10px] font-bold uppercase tracking-[.23em] text-white/75 ${isRtl ? "right-5" : "left-5"}`}>
               {t("DOCUMENTS / HANDLE WITH CARE", "المستندات / عناية في التعامل")}
